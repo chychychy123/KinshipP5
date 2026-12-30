@@ -1,0 +1,53 @@
+{
+  "mfnet": {
+    "train_crops": 7840,
+    "source": "runs/audit/published-knn.npz",
+    "original": "data/MFNet/nns/nns_vit_base_dinov3_p16_mfnet_train_five_224.npz",
+    "released_sha": "73b4b05b9d3c299c30de7b42d12e30e76ae6f7a47f66f60697321cd4bf3e0777",
+    "local_sha": "f06c48137050f6860d78e817bd352865ff3cdcd2d3e39f3d81f53d68089d1419",
+    "mean_overlap": 0.7081450437317784,
+    "median_common_out_of_7": 5.0,
+    "exact_row_order": 0.057525510204081635,
+    "chosen": "runs/audit/published-knn.npz",
+    "sha256": "73b4b05b9d3c299c30de7b42d12e30e76ae6f7a47f66f60697321cd4bf3e0777",
+    "prior_occupancy": {
+      "6630": 8,
+      "9945": 8,
+      "13002": 8
+    }
+  },
+  "nyu": {
+    "train_crops": 3975,
+    "source": "runs/P5plus/author-train.npz",
+    "original": "data/NYU_Depth/nns/nns_vit_small_dinov3_p16_nyu_train_five_224.npz",
+    "released_sha": "6aec92f00a7b95aa6aed33d86aaca2d25ccadf07ed6a4987edca4d22d60196d8",
+    "local_sha": "dd0946d1a1b2b6300929eed8b0682da9f8339b14afc41000678aa177b6769fa9",
+    "mean_overlap": 0.09480682839173406,
+    "median_common_out_of_7": 0.0,
+    "exact_row_order": 0.0,
+    "chosen": "data/NYU_Depth/nns/nns_vit_small_dinov3_p16_nyu_train_five_224.npz",
+    "sha256": "dd0946d1a1b2b6300929eed8b0682da9f8339b14afc41000678aa177b6769fa9",
+    "prior_occupancy": {
+      "5100": 13,
+      "7650": 13,
+      "10002": 13
+    }
+  },
+  "mcubes": {
+    "train_crops": 1510,
+    "source": "runs/CoverageAudit/mcubes-train.npz",
+    "original": "data/MCUBES/nns/nns_vit_small_dinov3_p16_mcubes_train_five_224.npz",
+    "released_sha": "625dccac1862afd74ab0112248e2ccd9bec3a2079990d5ddfcb37be2394a331c",
+    "local_sha": "23e8db7faee849d45de03aee2b4e87ec91edbb6aa137c013e954894b25a27b8d",
+    "mean_overlap": 0.6652790917691579,
+    "median_common_out_of_7": 5.0,
+    "exact_row_order": 0.017218543046357615,
+    "chosen": "runs/CoverageAudit/mcubes-train.npz",
+    "sha256": "625dccac1862afd74ab0112248e2ccd9bec3a2079990d5ddfcb37be2394a331c",
+    "prior_occupancy": {
+      "2040": 8,
+      "3060": 9,
+      "4002": 11
+    }
+  }
+}

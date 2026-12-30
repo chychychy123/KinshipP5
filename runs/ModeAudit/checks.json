@@ -1,0 +1,8 @@
+{
+  "gradient_error": 5.587935447692871e-09,
+  "dropout_balance": true,
+  "mean_probability_sum": 1.0,
+  "clean_active_identity": true,
+  "held_out_source": true,
+  "synthetic_new_slots": 1
+}

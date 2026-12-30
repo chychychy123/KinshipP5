@@ -1,0 +1,16 @@
+{
+  "mode": "transfer",
+  "sizes": [
+    256,
+    320,
+    448
+  ],
+  "flip": true,
+  "head": "uniform",
+  "code": {
+    "scale_consensus.py": "39c23cca7debd6ca5fb47b7147a3afc5519f4abf0dee51f2161e06f192189c1d",
+    "context_refine.py": "d7ff50bb0b74154930baad1fd261e3c246fe3727518dbab495f00916d449f4e6",
+    "benchmark.py": "0097a4c739ac2c50c4841c7a703e9e9462be7c442ac53e94dfcefda429875ed5",
+    "fit_transfer.py": "c89beb45a2b6a2be1ed56b55294fa5b1b8ee8d162f9f1ea862fd03918e13d3d3"
+  }
+}

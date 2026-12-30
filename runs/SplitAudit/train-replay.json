@@ -1,0 +1,182 @@
+{
+  "images": 302,
+  "source": "Read-only StrataP5 training support. No test split or learned parameter is exported.",
+  "counts": [
+    0,
+    0,
+    34092,
+    18939,
+    0,
+    0,
+    29109,
+    0,
+    0,
+    15,
+    0,
+    22639,
+    22609,
+    16891,
+    24963,
+    1,
+    48198,
+    24144,
+    0,
+    0
+  ],
+  "after": [
+    0,
+    0,
+    34092,
+    18939,
+    0,
+    0,
+    29109,
+    0,
+    0,
+    15,
+    0,
+    22639,
+    22609,
+    16891,
+    24963,
+    1,
+    48198,
+    24144,
+    0,
+    0
+  ],
+  "candidates": [
+    {
+      "vacant": 0,
+      "hits": 14415,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 11,
+      "supported_by": 250,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.06652483344078064
+    },
+    {
+      "vacant": 1,
+      "hits": 14501,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 81,
+      "supported_by": 237,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.06444194912910461
+    },
+    {
+      "vacant": 4,
+      "hits": 14212,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 265,
+      "supported_by": 239,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.07261909544467926
+    },
+    {
+      "vacant": 5,
+      "hits": 18084,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 232,
+      "supported_by": 296,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.09042204916477203
+    },
+    {
+      "vacant": 7,
+      "hits": 14387,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 256,
+      "supported_by": 243,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.06981733441352844
+    },
+    {
+      "vacant": 8,
+      "hits": 13684,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 195,
+      "supported_by": 228,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.06712557375431061
+    },
+    {
+      "vacant": 10,
+      "hits": 14484,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 295,
+      "supported_by": 258,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.07051561027765274
+    },
+    {
+      "vacant": 18,
+      "hits": 14583,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 218,
+      "supported_by": 246,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.0867609903216362
+    },
+    {
+      "vacant": 19,
+      "hits": 14353,
+      "lost_centers": [
+        9,
+        15
+      ],
+      "source": 43,
+      "supported_by": 241,
+      "old_mean_cos": 0.7762899398803711,
+      "candidate_mean_cos": 0.07620281726121902
+    }
+  ],
+  "median_top_similarity": 0.8426830768585205,
+  "training_image_coverage": [
+    0,
+    0,
+    252,
+    299,
+    0,
+    0,
+    252,
+    0,
+    0,
+    4,
+    0,
+    186,
+    240,
+    137,
+    170,
+    0,
+    187,
+    177,
+    1,
+    0
+  ],
+  "margin_mean": 0.48776140809059143
+}

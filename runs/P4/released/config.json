@@ -1,0 +1,9 @@
+{
+  "neighbors": "runs/audit/published-knn.npz",
+  "sha256": "73b4b05b9d3c299c30de7b42d12e30e76ae6f7a47f66f60697321cd4bf3e0777",
+  "step_limit": 10200,
+  "seed": 100,
+  "loader_seed": 18,
+  "num_workers": 16,
+  "training_only": "simultaneous isolated heads, no shared gradients from probes"
+}

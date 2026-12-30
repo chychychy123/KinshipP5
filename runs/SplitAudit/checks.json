@@ -1,0 +1,48 @@
+{
+  "cpu": [
+    {
+      "k": 8,
+      "nonsibling_unchanged": true,
+      "dense_identity": true,
+      "no_single_image_split": true,
+      "slots": 1
+    },
+    {
+      "k": 13,
+      "nonsibling_unchanged": true,
+      "dense_identity": true,
+      "no_single_image_split": true,
+      "slots": 1
+    },
+    {
+      "k": 20,
+      "nonsibling_unchanged": true,
+      "dense_identity": true,
+      "no_single_image_split": true,
+      "slots": 1
+    }
+  ],
+  "cuda": [
+    {
+      "k": 8,
+      "nonsibling_unchanged": true,
+      "dense_identity": true,
+      "no_single_image_split": true,
+      "slots": 1
+    },
+    {
+      "k": 13,
+      "nonsibling_unchanged": true,
+      "dense_identity": true,
+      "no_single_image_split": true,
+      "slots": 1
+    },
+    {
+      "k": 20,
+      "nonsibling_unchanged": true,
+      "dense_identity": true,
+      "no_single_image_split": true,
+      "slots": 1
+    }
+  ]
+}

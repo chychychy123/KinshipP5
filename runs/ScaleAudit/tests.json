@@ -1,0 +1,29 @@
+{
+  "8": {
+    "no_update_identity": true,
+    "stable_identity": true,
+    "finite": true
+  },
+  "13": {
+    "no_update_identity": true,
+    "stable_identity": true,
+    "finite": true
+  },
+  "20": {
+    "no_update_identity": true,
+    "stable_identity": true,
+    "finite": true
+  },
+  "BandMFNet": {
+    "target_max_delta": 0.0,
+    "finite_gradients": true
+  },
+  "BandSpectral": {
+    "target_max_delta": 0.0,
+    "finite_gradients": true
+  },
+  "BandMCubeS": {
+    "target_max_delta": 0.0,
+    "finite_gradients": true
+  }
+}

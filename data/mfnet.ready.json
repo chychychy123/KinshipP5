@@ -1,0 +1,21 @@
+{
+  "archive": "mfnet.zip",
+  "prefix": "MFNet/mfnet",
+  "file_count": 4788,
+  "uncompressed_bytes": 761331196,
+  "splits": {
+    "train": {
+      "file": "train.txt",
+      "rows": 1568,
+      "unique": 784,
+      "sha256": "e14ef52501a5d0000361e79acb42734f391427ac5a4164ad7864b0d2718269f7"
+    },
+    "evaluation": {
+      "file": "test.txt",
+      "rows": 393,
+      "unique": 393,
+      "sha256": "a236aa6ac7e55ec6b5e419b55c6934439611453939eee2c0bf7b0f0c34917c9d"
+    }
+  },
+  "train_eval_id_overlap": 0
+}

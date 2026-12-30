@@ -1,0 +1,21 @@
+{
+  "archive": "nyu.zip",
+  "prefix": "NYU_Depth/nyu",
+  "file_count": 4387,
+  "uncompressed_bytes": 3650953872,
+  "splits": {
+    "train": {
+      "file": "train.txt",
+      "rows": 795,
+      "unique": 795,
+      "sha256": "425665e6e6f1cc5f567fb400a7bdb19c425a22a5449d9cd9227dc9aefe593cfb"
+    },
+    "evaluation": {
+      "file": "val.txt",
+      "rows": 654,
+      "unique": 654,
+      "sha256": "8344358d30b6433e1cc03896f5e282513daae6be693fc665fea97aed1432cfa1"
+    }
+  },
+  "train_eval_id_overlap": 0
+}

@@ -1,0 +1,21 @@
+{
+  "archive": "mcubes.zip",
+  "prefix": "MCUBES/MCubeS",
+  "file_count": 2004,
+  "uncompressed_bytes": 7891784548,
+  "splits": {
+    "train": {
+      "file": "train.txt",
+      "rows": 302,
+      "unique": 302,
+      "sha256": "2ac136ebb2ab6d1142847bc326bdf56405c61e6c2d101c76af2fa2f8e5179cd7"
+    },
+    "evaluation": {
+      "file": "test.txt",
+      "rows": 102,
+      "unique": 102,
+      "sha256": "0e9f94a08ec24e2a5e48521e280445983409ec0f9859fecc75944614075be70b"
+    }
+  },
+  "train_eval_id_overlap": 0
+}
